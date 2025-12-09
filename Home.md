@@ -20,7 +20,7 @@
 
 ##  Sobre o Projeto
 
-Este projeto implementa uma **Máquina Virtual Java (JVM)** capaz de carregar e executar arquivos binários `.class`. O projeto consolida o desenvolvimento do Leitor/Exibidor (Fase 1) com o Interpretador de Bytecode (Fase 2).
+Este projeto implementa uma **Máquina Virtual Java (JVM)** capaz de carregar e executar arquivos binários `.class`. O projeto consolida o desenvolvimento do Leitor/Exibidor com o Interpretador de Bytecode.
 
 ### Características do Projeto
 * **Linguagem:** C (C99 Standard)
